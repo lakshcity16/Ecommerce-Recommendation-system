@@ -1,0 +1,8 @@
+__pycache__/
+.env
+*.pkl
+*.csv
+*.db
+*.xls
+venv/
+node_modules/
